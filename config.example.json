@@ -1,0 +1,11 @@
+{
+  "domain": "data.seattle.gov",
+  "dataset_id": "76t5-zqzr",
+  "date_field": "applieddate",
+  "party_field": "contractorcompanyname",
+  "lookback_days": 30,
+  "extra_where": "permitclassmapped = 'Residential'",
+  "watchlist": ["Village Builders", "Vivid Development LLC", "Dowbuilt", "Green Canopy"],
+  "report_fields": ["permitnum", "permittypemapped", "statuscurrent", "originaladdress1", "estprojectcost"],
+  "pulse_rows": 12
+}
